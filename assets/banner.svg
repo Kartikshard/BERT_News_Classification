@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B16"/><stop offset="50%" stop-color="#11152A"/><stop offset="100%" stop-color="#070B16"/>
+      <animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"><animate attributeName="stop-color" values="#00E5FF;#FF4FD8;#FFE66D;#00E5FF" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#FF4FD8"><animate attributeName="stop-color" values="#FF4FD8;#FFE66D;#00E5FF;#FF4FD8" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="1384" height="404" rx="28" fill="url(#bg)" stroke="#00E5FF" stroke-width="2">
+    <animate attributeName="stroke" values="#00E5FF;#FF4FD8;#FFE66D;#00E5FF" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <g opacity=".72" stroke="#00E5FF" stroke-width="2">
+    <path d="M90 100 L220 180 L110 300 L300 330 L365 205 L510 105 L590 270 L740 120 L835 275 L990 150 L1110 315 L1280 210" fill="none" stroke-dasharray="8 14">
+      <animate attributeName="stroke-dashoffset" from="0" to="-110" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#00E5FF">
+    <circle cx="90" cy="100" r="6"><animate attributeName="r" values="5;10;5" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="180" r="7"><animate attributeName="r" values="6;11;6" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="110" cy="300" r="6"><animate attributeName="r" values="5;9;5" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="330" r="7"><animate attributeName="r" values="6;12;6" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="590" cy="270" r="7"><animate attributeName="r" values="6;12;6" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="835" cy="275" r="7"><animate attributeName="r" values="6;12;6" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1110" cy="315" r="7"><animate attributeName="r" values="6;12;6" dur="2.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="700" y="185" text-anchor="middle" fill="url(#titleGrad)" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800">AG NEWS + BERT</text>
+  <text x="700" y="235" text-anchor="middle" fill="#E8ECF7" font-family="Arial, Helvetica, sans-serif" font-size="23">Fine-tuning a pretrained Transformer for 4-class news classification</text>
+  <text x="700" y="280" text-anchor="middle" fill="#9BA7C2" font-family="Arial, Helvetica, sans-serif" font-size="17">Tokenize → Fine-tune → Evaluate → Analyze</text>
+</svg>
